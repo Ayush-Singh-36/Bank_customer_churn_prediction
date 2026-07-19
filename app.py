@@ -35,10 +35,10 @@ class GeneralizedFeatureVector(BaseModel):
     numerical_field_credit_limit: float = Field(ge = 1438.3, le = 34516.000, default = 8631.953698, description = "Credit limit on the credit card")
     numerical_field_total_revolving_bal: float = Field(ge = 0.0, le = 2517.000, default = 1162.814061, description = "total revolving balance on the credit card")
     numerical_field_avg_open_to_buy: int = Field(ge = 3, le = 34516, default = 7469, description = "open to buy credit line")
-    numerical_field_total_amt_chng_q4_q1: float = Field(ge = 0, le = 3, default = 0, description = "change in transaction amount")
+    numerical_field_total_amt_chng_q4_q1: float = Field(ge = 0, le = 3, default = 0.759941, description = "change in transaction amount")
     numerical_field_total_trans_amt: float = Field(ge = 510.0, le = 18484.000, default = 4404.086304, description = "total transaction amount")
     numerical_field_total_trans_ct: int = Field(ge = 10, le = 139, default = 65, description = "total transaction count")
-    numerical_field_total_ct_chng_q4_q1: int = Field(ge = 0, le = 3, default = 64, description = "change in transaction count")
+    numerical_field_total_ct_chng_q4_q1: int = Field(ge = 0, le = 3, default = 0, description = "change in transaction count")
     numerical_field_avg_utilization_ratio: float = Field(ge = 0.0, le = 0.999, default = 0.274894, description = "average card utilization ratio")
 
 # REAL LIVE PREDICTION ROUTE
