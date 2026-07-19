@@ -1,0 +1,9 @@
+fastapi[standard]
+streamlit
+requests
+pydantic
+pandas
+numpy
+scikit-learn
+fastapi
+typing
